@@ -3,14 +3,14 @@ import { ThemeProvider, createGlobalStyle } from "styled-components";
 
 import Header from "./components/Header";
 
-import Users from "./components/users/Users";
-import { Admin } from "./components/Admin/Admin";
-import RickAndMorty from "./components/rick-morty/RickAndMorty";
+import Users from "./components/Users/Users";
+import { Admin } from "./components/Adim/Admin";
+import RickAndMorty from "./components/UsersRickAndMorty/RickAndMorty";
 import Login from "./components/Login/Login";
 
-const darkTheme = {
-  pageBg: `linear-gradient(to right bottom,#1c1c1c,#3a3a3a,#5a5a5a,#7f1f7f)`,
-  headerBg: `linear-gradient(to right bottom,#1c1c1c,#3a3a3a,#5a5a5a,#7f1f7f)`,
+const Theme = {
+  pageBg: `linear-gradient(to right bottom,#1e00c7,#837b7b,#48ff00,#890089)`,
+  headerBg: `linear-gradient(to right bottom,#1c1c1c,#8a8a8a,#530000,#ff04ff)`,
   cardBg: "#3c3e44",
   text: "#ffffff",
   buttonBg: "#ffffff",
@@ -47,7 +47,7 @@ export default function App() {
   };
 
   return (
-    <ThemeProvider theme={darkTheme}>
+    <ThemeProvider theme={Theme}>
       <GlobalStyle />
 
       <Header

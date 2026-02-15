@@ -46,7 +46,7 @@ const CardsGrid = styled.div`
 `;
 
 const CharacterCard = styled.article`
-  background: #3c3e44;
+  background: #6f7072;
   color: #fff;
   border-radius: 12px;
   overflow: hidden;
